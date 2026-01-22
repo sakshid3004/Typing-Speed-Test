@@ -1,4 +1,4 @@
-# Typing Speed Test
+# Typing Speed Test🖋️⏱️
 
 ## Project Overview
 This is a simple **Typing Speed Test** application built using **Python**.  
